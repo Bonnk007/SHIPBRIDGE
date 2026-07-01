@@ -37,24 +37,6 @@ Auto-fill a CPI specification document from the parsed iFlow — components, dat
 ### Checkpoint *(experimental)*
 An advanced runtime checkpoint that pauses a real CPI iFlow and streams its state into ShipBridge. Requires adding a Groovy script to your iFlow. Experimental — not needed for normal simulation.
 
----
-
-## Setup
-
-```bash
-npm install
-npm run dev        # runs client (Vite) + server (Express) together
-```
-
-The client runs on the Vite dev port; the API server runs on `http://localhost:3001`.
-
-For AI features (Groovy/mapping prediction, the CPI Assistant, Spec Builder generation), add an Anthropic API key:
-
-```bash
-# .env
-ANTHROPIC_API_KEY=sk-ant-...
-ANTHROPIC_MODEL=claude-sonnet-4-6   # optional
-```
 
 Build for production:
 
