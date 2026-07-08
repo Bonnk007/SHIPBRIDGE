@@ -17,11 +17,6 @@ Two modes for redaction: Personal (no masking, your own debug view) and Share-sa
 
 Requires Trace log level enabled on the iFlow in CPI Web UI (auto-resets after 10 minutes).
 
-### Simulator — *trace locally before redeploying*
-Upload iFlow ZIPs and trace message state step by step. Watch routers branch, splitters fan out, and exceptions route to the subprocess. Click any step to see the message body, headers, and properties before and after it ran.
-- **Deterministic** for Content Modifier, Router, Filter, Splitter/Gather.
-- **AI-predicted** for Groovy scripts and message mappings — clearly labelled, never presented as real runtime output.
-
 ### Live Trigger — *test deployed iFlows without a sender system*
 Send payloads directly to a deployed CPI endpoint with OAuth2 or Basic Auth and custom headers. No Postman setup, no sender system required. Responses come back inline.
 
